@@ -1,5 +1,5 @@
 # t626-pro-v2-cfg-decryptor
-เครื่องมือถอดรหัสไฟล์ backup (.cfg) สำหรับเราเตอร์ Skyworth T626 Pro V2 เพื่อดูค่าตั้งค่าและรหัส superadmin
+เครื่องมือถอดรหัสไฟล์ backup (.cfg) สำหรับเราเตอร์ S*y**rth T626 Pro V2 เพื่อดูค่าตั้งค่าและรหัส superadmin
 
 
 สคริปต์ถอดรหัสไฟล์ backup `romfile.cfg` ที่ขึ้นต้นด้วย `AES:` แล้วสรุปออกมาเป็นตาราง HTML, CSV, Markdown หรือ Excel
