@@ -18,7 +18,9 @@ Python 3.8 ขึ้นไป และ openssl ถ้าไม่มี openssl
 
 --sn   device serial number
 
---mac  macaddress
+--mac  mac address
+
+หาได้จากหน้า status
 
 ```bash
 python3 romfile_extract.py romfile.cfg \
