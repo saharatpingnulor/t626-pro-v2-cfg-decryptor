@@ -16,6 +16,9 @@ Python 3.8 ขึ้นไป และ openssl ถ้าไม่มี openssl
 
 ## ใช้งาน
 
+--sn   device serial number
+--mac  macaddress
+
 ```bash
 python3 romfile_extract.py romfile.cfg \
   --mac F0:62:48:43:C5:FA \
